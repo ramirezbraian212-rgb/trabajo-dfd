@@ -1,0 +1,35 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+32
+'ingrese los valores de a,b y c'
+5
+1
+5
+a,b,c
+6
+1
+1
+d
+13
+(b*b)-(4*a*c)
+6
+2
+2
+x1
+18
+(-b+sqrt(d))/(2*a)
+2
+x2
+18
+(-b-sqrt(d))/(2*a)
+4
+1
+30
+'las raices son:', x1, 'y' ,x2
+1
